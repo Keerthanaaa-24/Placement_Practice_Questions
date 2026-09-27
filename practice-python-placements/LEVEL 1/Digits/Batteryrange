@@ -2,7 +2,6 @@ T = int(input())
 
 for i in range(T):
     battery = int(input())
-
     if battery >= 80:
         print("YES")
     else:
